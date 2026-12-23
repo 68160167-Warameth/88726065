@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    th,
+    td {
+      text-align: center;
+      padding: 4px 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header id="home">
+      <h1 class="site-title">พอร์ตโฟลิโอของฉัน</h1>
+      <hr>
+    </header>
+
+    <nav class="menu d-none d-md-flex">
+      <img src="https://memeprod.ap-south-1.linodeobjects.com/user-maker/32e407fe0f7c3d811cad8bf1a1873b5b.gif"
+        height="60" alt="meme gif">
+      <a href="#home">หน้าแรก</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+
+    <main>
+      <section id="skills">
+        <h2>ทักษะที่กำลังศึกษา</h2>
+        <div class="container">
+          <ul class="row list-unstyled">
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">HTML</div>
+              </div>
+            </li>
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">CSS</div>
+              </div>
+            </li>
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">JavaScript</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>รายวิชาที่ลงทะเบียน</h2>
+        <table>
+          <caption>
+            รายวิชาที่ลงทะเบียนภาคเรียนนี้
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">รหัสวิชา</th>
+              <th scope="col">ชื่อวิชา</th>
+              <th scope="col">หน่วยกิต</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>88726065</td>
+              <td>Front-End Web Development</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="mt-3 d-flex align-items-center gap-3">
+        <button class="btn-contact">ติดต่อฉัน</button>
+        <button class="btn-portfolio">ดูผลงาน</button>
+        <button class="btn-custom">กดตรงนี้</button>
+        <div class="d-flex align-items-center gap-2">
+          <div class="spinner"></div>
+          <span>กำลังโหลด...</span>
+        </div>
+      </section>
+      <section class="mt-4">
+        <h2>ทักษะเพิ่มเติม (CSS Grid)</h2>
+        <ul class="skill-grid">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Bootstrap</li>
+          <li>Git</li>
+          <li>Figma</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 68160167 วราเมศ พรหมบรรดาโชค</p>
+    </footer>
+  </div>
+
+  <a href="http://www.buu.ac.th">BUU</a>
+  <img src="p1.png" alt="p1 Logo">
+  <script src="script.js"></script>
+</body>
+
+</html>
